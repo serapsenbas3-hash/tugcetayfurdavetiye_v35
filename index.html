@@ -1,0 +1,43 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Tuğçe & Tayfur</title><link rel="stylesheet" href="style.css"></head><body>
+  <section class="section" id="page1">
+    <div class="bg-img" style="background-image:url('assets/ahlar_koprusu.png');"></div>
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">Tuğçe &amp; Tayfur</h1>
+      <p class="hero-sub">Bir ömür boyu sürecek beraberliğimize ilk adımı atarken siz değerli dostlarımızı aramızda görmekten mutluluk duyarız.</p>
+    </div>
+    <div class="scroll-hint">Detaylar için aşağı kaydırınız.</div>
+  </section>
+  <section class="page2" id="page2">
+    <div class="bg-img" style="background-image:url('assets/sayfa2.jpg');filter:blur(3px) brightness(0.9)"></div>
+    <div class="overlay"></div>
+    <div class="info-box" role="region" aria-label="Düğün Bilgileri">
+      <h2>Düğün Bilgileri</h2>
+      <div class="info-list">
+        <div><strong>Adres:</strong> Denizköşkler, Dr. Sadık Ahmet Cd. No:35, 34315 Avcılar/İstanbul</div>
+        <div><strong>Tarih:</strong> 4 Ekim 2025 Cumartesi</div>
+        <div><strong>Saat:</strong> 19:00 - <strong>Nikah:</strong> 19:15</div>
+      </div>
+      <button class="btn-green" onclick="window.open('https://www.google.com/maps/search/?api=1&query=Ezo+Davet+Denizköşkler+Avcılar','_blank')">Yol Tarifi</button>
+      <div class="countdown" id="countdown"></div>
+    </div>
+  </section>
+  <section class="page3" id="page3">
+    <div class="bg-img" style="background-image:url('assets/ISTEME.jpg');filter:blur(1px) brightness(0.95)"></div>
+    <div class="overlay"></div>
+    <div style="width:100%;max-width:1100px;padding:1rem;position:relative;">
+      <div style="height:55vh"></div>
+      <div class="form-card" aria-live="polite">
+        <form id="katilimForm" action="https://formsubmit.co/tt16052025@gmail.com" method="POST">
+          <input type="hidden" name="_captcha" value="false">
+          <label for="adsoyad">Adınız Soyadınız:</label>
+          <input id="adsoyad" name="Ad Soyad" type="text" placeholder="Adınız Soyadınız" required>
+          <label for="katsayi">Katılımcı Sayısı:</label>
+          <input id="katsayi" name="Katılımcı Sayısı" type="number" placeholder="Katılımcı Sayısı" required>
+          <button type="submit">Gönder</button>
+        </form>
+        <div id="tesekkurMesaji"><p><strong>Teşekkürler. Düğünde görüşürüz 🎉</strong></p></div>
+      </div>
+    </div>
+  </section>
+<script src="script.js"></script></body></html>
